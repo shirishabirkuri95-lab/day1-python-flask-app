@@ -1,0 +1,7 @@
+=== AUDIT SUMMARY ===
+Total Filtered Employees: 3
+Total Projects: 3
+
+Ravi - IT - Salary: 60000 - Bonus: 6000.0
+Sneha - Finance - Salary: 55000 - Bonus: 5500.0
+Kiran - IT - Salary: 80000 - Bonus: 8000.0
